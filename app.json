@@ -1,0 +1,67 @@
+{
+  "expo": {
+    "name": "Peek Park",
+    "slug": "PeekPark",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/pp1.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "sdkVersion": "53.0.0",
+    "platforms": [
+      "android",
+      "ios",
+      "web"
+    ],
+    "splash": {
+      "image": "./assets/pp1.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#40E0D0"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "This app needs access to location to find nearby parking lots and provide navigation.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "This app needs access to location to find nearby parking lots and provide navigation."
+      },
+      "config": {
+        "googleMapsApiKey": "AIzaSyCI4rF53Z351u_VwN5d6xZmNdyPsgwEq3o"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/pp1.png",
+        "backgroundColor": "#40E0D0"
+      },
+      "edgeToEdgeEnabled": true,
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION"
+      ],
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyCI4rF53Z351u_VwN5d6xZmNdyPsgwEq3o"
+        }
+      },
+      "package": "com.tech.workspace.ws.PeekPark"
+    },
+    "web": {
+      "favicon": "./assets/pp1.png"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow PeekPark to use your location to find nearby parking lots."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "ee2faf14-4838-4b82-98e0-370b37264d5b"
+      }
+    }
+  }
+}
