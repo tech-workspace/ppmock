@@ -2,7 +2,7 @@
 
 # ppm
 
-# peekpark mobile app v1
+# peekpark mobile app v1 - this is a mock app v1
 
 # PeekPark - React Native Mobile Application
 
